@@ -167,6 +167,8 @@ section{padding:74px 0}
 .tag{display:inline-block;color:var(--aqua-soft);font-weight:800;letter-spacing:2.2px;font-size:13px;text-transform:uppercase;margin-bottom:12px}
 .tag::before{content:"";display:inline-block;width:26px;height:3px;background:var(--aqua);vertical-align:middle;margin-right:10px;border-radius:2px}
 .btn{display:inline-flex;align-items:center;gap:10px;padding:14px 24px;border-radius:10px;font-weight:600;text-decoration:none;border:2px solid transparent;cursor:pointer;font-size:16px}
+.polyares-quote-button{min-height:52px;justify-content:center;white-space:nowrap;flex:none}
+.header-in{min-height:68px}
 .btn-aqua{background:var(--aqua);color:#12304A}
 .btn-aqua:hover{background:#2CC6D3}
 .btn-ghost{border-color:var(--aqua);color:var(--aqua-soft);background:transparent;font-weight:600}
@@ -281,7 +283,7 @@ nav.main{display:none!important}
 /* Video sections */
 .video-sec{display:grid;grid-template-columns:1.25fr 1fr;gap:28px;align-items:center}
 .video-frame{border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);line-height:0}
-.video-frame video{width:100%;height:auto;display:block}
+.video-frame video{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block;background:#12304A}
 .checklist{list-style:none;padding:0;margin:16px 0 0}
 .checklist li{padding:9px 0 9px 34px;position:relative;color:var(--muted);border-bottom:1px solid var(--line)}
 .checklist li:last-child{border-bottom:0}
