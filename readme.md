@@ -1,4 +1,13 @@
-# Water Damage Lubbock — change log\n\n## Dashboard\n\n- Live site: https://www.waterdamagelubbock.com/\n- Repository: https://github.com/nadeem-dev03/water-damage-lubbock\n- Guides: 7 (newest: [How Long Does Water Extraction Take?](https://www.waterdamagelubbock.com/blog/how-long-does-water-extraction-take/))\n- Service-area pages: 38 (32 town pages enriched with the Wolfforth extraction-timing section, plus Lubbock and 5 county hubs)\n- Sitemap: https://www.waterdamagelubbock.com/sitemap.xml\n- Last update: 2027-01-01 — extraction guide published, homepage card added, footer guide link added site-wide, 32 town pages enriched
+# Water Damage Lubbock — change log
+
+## Dashboard
+
+- Live site: https://www.waterdamagelubbock.com/
+- Repository: https://github.com/nadeem-dev03/water-damage-lubbock
+- Guides: 7 (newest: [How Long Does Water Extraction Take?](https://www.waterdamagelubbock.com/blog/how-long-does-water-extraction-take/))
+- Service-area pages: 38 (32 town pages enriched with the Wolfforth extraction-timing section, plus Lubbock and 5 county hubs)
+- Sitemap: https://www.waterdamagelubbock.com/sitemap.xml
+- Last update: 2027-01-01 — extraction guide published, homepage card added, footer guide link added site-wide, 32 town pages enriched
 
 - 2026-12-13: Technical SEO audit — canonical/sitemap/robots verified healthy (www consistent, sitemap 46 URLs); homepage hero image given descriptive alt text. Title/meta CTR proposals pending owner approval (zero clicks, impressions rising; keyword work at its turn in sequence).
 - 2026-12-20: PageSpeed mobile CLS fix (was 0.23, score 84) — section videos given aspect-ratio 16/9 + object-fit so they reserve height before metadata loads; LeadSmart estimate button given min-height/nowrap and header min-height so the embed restyle cannot shift header/hero.
